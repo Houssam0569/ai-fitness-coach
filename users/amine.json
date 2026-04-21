@@ -1,0 +1,29 @@
+{
+    "level": "intermediate",
+    "goal": "strenght",
+    "injury": "none",
+    "days": 3,
+    "age": 20,
+    "history": [
+        {
+            "score": 813,
+            "date": "2026-04-21 20:44",
+            "completed": true
+        },
+        {
+            "score": 30,
+            "date": "2026-04-21 20:54",
+            "completed": false
+        },
+        {
+            "score": 0,
+            "date": "2026-04-21 20:57",
+            "completed": false
+        },
+        {
+            "score": 83,
+            "date": "2026-04-21 21:06",
+            "completed": false
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "level": "advanced",
+    "goal": "strenght",
+    "injury": "none",
+    "days": 5,
+    "age": 44,
+    "history": [
+        {
+            "score": 0,
+            "date": "2026-04-21 21:02",
+            "completed": false
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "level": "beg",
+    "goal": "strenght",
+    "injury": "none",
+    "days": 5,
+    "age": 20,
+    "history": [
+        {
+            "score": 634,
+            "date": "2026-04-20 12:53",
+            "completed": false
+        }
+    ]
+}

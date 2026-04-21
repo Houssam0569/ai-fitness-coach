@@ -1,0 +1,51 @@
+{
+    "level": "intermediate",
+    "goal": "strenght ",
+    "injury": "none",
+    "days": 4,
+    "age": 25,
+    "history": [
+        {
+            "score": 0,
+            "date": "2026-04-20 12:23"
+        },
+        {
+            "score": 0,
+            "date": "2026-04-20 12:25"
+        },
+        {
+            "score": 400,
+            "date": "2026-04-20 12:28"
+        },
+        {
+            "score": 10,
+            "date": "2026-04-20 12:37",
+            "completed": false
+        },
+        {
+            "score": 600,
+            "date": "2026-04-20 13:00",
+            "completed": false
+        },
+        {
+            "score": 0,
+            "date": "2026-04-20 18:08",
+            "completed": false
+        },
+        {
+            "score": 379,
+            "date": "2026-04-20 19:29",
+            "completed": false
+        },
+        {
+            "date": "2026-04-20 19:47",
+            "score": 16,
+            "completed": false
+        },
+        {
+            "score": 289,
+            "date": "2026-04-21 20:34",
+            "completed": false
+        }
+    ]
+}

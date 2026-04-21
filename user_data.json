@@ -1,0 +1,21 @@
+{
+    "level": "advanced",
+    "goal": "weight_loss",
+    "injury": "none",
+    "days": 6,
+    "age": 24,
+    "history": [
+        90,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        90,
+        470,
+        310,
+        160
+    ]
+}
